@@ -1,0 +1,17 @@
+CREATE DATABASE IF NOT EXISTS employee_db;
+USE employee_db;
+
+CREATE TABLE Employees (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Email VARCHAR(100) NOT NULL,
+    Department VARCHAR(50),
+    Salary DECIMAL(10,2) NOT NULL CHECK (Salary > 0)
+);
+
+INSERT INTO Employees (Name, Email, Department, Salary) VALUES
+('Alice Johnson', 'alice.johnson@example.com', 'HR', 30000.00),
+('Bob Smith', 'bob.smith@example.com', 'IT', 45000.00),
+('Charlie Brown', 'charlie.brown@example.com', 'Finance', 52000.00),
+('Diana Prince', 'diana.prince@example.com', 'Admin', 38000.00),
+('Ethan Hunt', 'ethan.hunt@example.com', 'Operations', 60000.00);
